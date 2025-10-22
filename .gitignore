@@ -1,0 +1,6 @@
+# Ignore large and unnecessary files
+*.zip
+*.pyd
+moodify-env/
+.ipynb_checkpoints/
+__pycache__/
